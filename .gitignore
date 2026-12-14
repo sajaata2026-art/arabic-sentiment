@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.env
+
+# Trained models and checkpoints
+model/
+checkpoints/
+wandb/
+*.safetensors
+*.bin
+
+# Generated evaluation outputs (add deliberately if you want to publish them)
+results.csv
+confusion_matrix.png
+
+# Local datasets
+data/
+*.csv
